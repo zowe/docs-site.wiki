@@ -5,7 +5,7 @@ Before making any changes/edits, go to GH Desktop and ensure your local reposito
 To edit a topic, click on a file in the left navigation pane to open the file contents in the right editing pane.
 After finishing your updates, click Ctrl-S or File > Save to save your changes. 
 
-**How to comment out text:**  Enclose text with <!--xxx-->, where xxx is the text.
+**How to comment out text:**  Enclose text with `<!--xxx-->`, where _xxx_ is the text.
 
 ## About DCO
 
