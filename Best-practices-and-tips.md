@@ -1,3 +1,12 @@
+## Best practice for editing files
+
+Before making any changes/edits, go to GH Desktop and ensure your local repository is up to date: click Fetch origin and click Pull origin if you see that there are changes that you have not pulled (updated) in your local repository. This is indicated by a small notification dot with the number of upcoming changes.
+
+To edit a topic, click on a file in the left navigation pane to open the file contents in the right editing pane.
+After finishing your updates, click Ctrl-S or File > Save to save your changes. 
+
+**How to comment out text:**  Enclose text with <!--xxx-->, where xxx is the text.
+
 ## About DCO
 
 From Brandon:
@@ -21,6 +30,4 @@ Code: 
 ```
 <iframe class="embed-responsive-item" id="youtubeplayer" title="Zowe overview demo" type="text/html" width="640" height="390" src="https://www.youtube.com/embed/NX20ZMRoTtk" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen> </iframe>
 ```
-
-
 
