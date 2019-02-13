@@ -9,11 +9,9 @@ After finishing your updates, click Ctrl-S or File > Save to save your changes.
 
 ## About DCO
 
-From Brandon:
-
 "...technically every commit should be signed off as that is the idea behind DCO automation". 
 
-I just re-enabled the DCO signoff tool https://github.com/coderanger/dco on my PC, I highly recommend using this if you don't want to copy/paste your signature in every commit manually.This works for me when committing via command-line or Github Desktop.
+You can enable the DCO signoff tool https://github.com/coderanger/dco on PC if you don't want to copy/paste your signature in every commit manually. This works when committing via command-line or Github Desktop.
 
 If you make commits directly in the GitHub UI, you still must paste your signature into the commit.
 
