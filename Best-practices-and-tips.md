@@ -1,4 +1,4 @@
-## Best practice for editing files
+## Editing files
 
 Before making any changes/edits, go to GH Desktop and ensure your local repository is up to date: click Fetch origin and click Pull origin if you see that there are changes that you have not pulled (updated) in your local repository. This is indicated by a small notification dot with the number of upcoming changes.
 
@@ -19,13 +19,13 @@ If you make commits directly in the GitHub UI, you still must paste your signatu
 
 Periodically clean up unused branches and repos that you own. 
 
-## Embed videos in docs
+## Doc staging branch
+https://github.com/zowe/docs-site/tree/docs-staging
 
-Example: 
-https://zowe.github.io/docs-site/latest/getting-started/overview.html
-
-Code: 
-```
-<iframe class="embed-responsive-item" id="youtubeplayer" title="Zowe overview demo" type="text/html" width="640" height="390" src="https://www.youtube.com/embed/NX20ZMRoTtk" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen> </iframe>
-```
+- Hosts draft information for the next release. All content for the next new release should go to this branch instead of master branch before delivery.
+- Remember to add release notes when a new feature or enhancement etc is made that has impact on user behavior
+- Need to continuously sync updates from the master branch. You can understand the relationship between master branch and doc-staging as follows: 
+  ```docs-staging = master + new release content```
+- Copy over files to the master branch before delivery
+- Can run local docs site to verify updates and do review. Need to educate your reviewer. 
 
