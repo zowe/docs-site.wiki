@@ -24,14 +24,23 @@ If you simply want to edit pages that are already there:
 2. Commit changes with git.
 
 
-# How to build the site locally
-
-Use the following commands: 
+# How to build the site
 
 `npm install` (first time)
-`npm run docs:dev`   (or use yarn for slightly faster process. google it and install first, then use just `yarn docs:dev`
-(kill process ctrl+z or close window)
+`npm run docs:dev`  
+## Preview Locally
+1. `npm install` (first time)
+1. Run `npm run docs:dev`. (or use yarn for slightly faster process. google it and install first, then use just `yarn docs:dev`
+(You can kill process using ctrl+z or close window)
+1. Navigate to port on 'Done' message.
+    - For example `http://localhost:8080/docs-site/`
 
+## Troubleshooting 
+### Errors when building locally? 
+1. Stop (`CMD + Z`) and rerun start script `npm run docs:dev`
+2. If still errors, look for '<' in problem file not wrapped in code syntax.
+    - Issues with files can be found at the top of red error text.
+3. Look for images that are being called but do not exist in the file system. 
 
 Useful Links:
 - GitHub Source - https://github.com/zowe/docs-site
