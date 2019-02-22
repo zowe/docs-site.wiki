@@ -11,7 +11,7 @@
     - Provide better TOC. See [issue #286](https://github.com/zowe/docs-site/issues/286) and [issue #344](https://github.com/zowe/docs-site/issues/344).
     - Use a theme that aligns with Zowe.org.
   - Better onboarding for new users
-    - Better prereq doc to help users set up environment more efficienty
+    - Better prereq doc to help users set up the environment more efficiently
     - Better and tested install information to provide enhanced install experience
     - More videos/demos to guide installation
     - Closer collaboration with onboarding squad to identify onboarding issues
@@ -20,7 +20,7 @@
     - Reduce overlapping content on zowe.org and Zowe doc site for better integration
   - Embedded assistance 
     - To embed documentation as a plug-in in Zowe Desktop or in Zowe build
-    - Targted for users who don't have Internet connection in their enterprise environment so they cannnot read docs online.  
+    - Targeted for users who don't have an Internet connection in their enterprise environment which prevents them from reading docs online.  
 	  
 ### Specific short term and long term planning
       
@@ -31,7 +31,7 @@
 - Quick start guide/Use case articles. Adding a lightweight "Zowe CLI quick start" section to quickly walk advanced users through installation, issuing first commands, using profiles, and writing scripts.  https://github.com/zowe/docs-site/issues/374
 - More advanced topics will be added as time allows - Interacting with IMS/CICS/Db2, using Jenkins to run mainframe automation, etc... 
 - Complete and publish Zowe CLI Plug-in for IBM IMS doc and publish (In Progress) 
-- Improve usage documentation for how to to define CLI connection details (via CLI, profiles, or environment variables). Currently missing information and lacking examples for issuing commands. 
+- Improve usage documentation for how to define CLI connection details (via CLI, profiles, or environment variables). Currently missing information and lacking examples for issuing commands. 
    - https://github.com/zowe/docs-site/issues/256   
    - https://github.com/zowe/docs-site/issues/220   
    - https://github.com/zowe/docs-site/issues/216
