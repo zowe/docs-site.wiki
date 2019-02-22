@@ -6,6 +6,7 @@
     - Analyze Google Analytics data to get insights on user behavior and identify potential documentation improvements.
     - Enhance SEO performance to attract more visitors from Google
     - Collect more user feedback to drive documentation improvements
+    - How to measure the Net Promoter Score (NPS) of our deliverables?
   - Better doc site UX
     - Provide better TOC. See [issue #286](https://github.com/zowe/docs-site/issues/286) and [issue #344](https://github.com/zowe/docs-site/issues/344).
     - Use a theme that aligns with Zowe.org.
