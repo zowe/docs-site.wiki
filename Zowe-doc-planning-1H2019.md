@@ -14,7 +14,7 @@
     - Better prereq doc to help users set up the environment more efficiently
     - Better and tested install information to provide enhanced install experience
     - More videos/demos to guide installation
-    - Closer collaboration with onboarding squad to identify onboarding issues
+    - Closer collaboration with onboarding squad to identify onboarding issues and create useful content. See the [onboarding squad plan](https://github.com/zowe/community/wiki/Zowe-On-boarding-PI-Short-Medium-Term-Goals).
   - Migration of Zowe.org
     - Migrate to GitHub pages to allow users to propose changes
     - Reduce overlapping content on zowe.org and Zowe doc site for better integration
@@ -40,6 +40,7 @@
   - 2019Q1: zTrial guided tour
   - 2019Q1: More interactive doc format (GIFs, videos, etc). Including: How to download and prepare the Zowe package; How to install Node for Zowe; How to install Zowe on z/OS
   - More troubleshooting information
+  - Create documentation for new features and enhance existing documentation
   
 #### **Rocket:**
 
