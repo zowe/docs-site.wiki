@@ -1,5 +1,43 @@
 Review this section to find the how-to information about Zowe docs.
 
+# What is the Pull Request process and how to submit a PR? 
+
+## Understanding the doc branches
+
+Before you get started with the authoring work, it's necessary that you understand the different branches to work on. 
+* `master` is a branch for the published doc here: https://zowe.github.io/docs-site/latest/. This branch contains the latest release content.
+* `docs-staging` is a branch for all of our collective work leading up to each release. We open a PR when content is ready for review, gather feedback, and merge it all at once into master branch to publish.
+* `v0.9.x` is a branch for the published doc of version 0.9.x.
+* Branches that start with `release-` contain archived patch release documentation for historical tracking.
+* You can have your own personal branch to work on content for a certain issue or feature. However, be sure to cehck and remove unused personal branches periodically for easy maintainance. Usually when your branch is merged, you can safey delete it.
+ 
+## When to open a PR and how?
+PR is optional when you submit changes to `docs-staging` branch while required for the `master` branch. To be specific:
+
+For `docs-staging`
+- **You can directly submit changes to the `docs-staging` branch when the change does not require anyone to review** such as a typo/broken link fix or simple doc changes. 
+   
+   To directly submit changes, switch to the `docs-staging` branch on your local desktop, make the changes, and then commit and push the changes to the remote server. Then you're done! The changes will be reflected in the `docs-staging` branch immediately.
+
+- **It is highly recommended that you open a PR against the `docs-staging` branch when you have a lot of changes to make or when your work requires anyone to review before it's ready to go**. 
+
+   To do this, you must create a new branch like `at-tls-doc` based on the `docs-staging` branch. Then make and commit changes on your new branch. When changes are ready, create a PR to merge into the `docs-staging` branch and fill in the PR information to request review etc. When the review is done, the PR can be merged to the `docs-staging branch`.
+
+So as you see, a PR adds kind of a review layer to the whole process.
+
+For `master`
+When making changes to the `master` branch, you have to create a PR each time. The `master` branch contains the official published doc and it enforces a series of checks like broken link, DCO, and build check by forcing a PR to be opened. You submit PRs against the `master` branch normally in two cases:
+- **Publish the next release doc like 1.0.1 doc.** To do this, create a PR to merge the `docs-staging` branch into the `master` branch usually three days before the GA date.
+- **Submit doc fixes to published doc**. For example, someone reported a typo, a broken link or proposed rewording of a sentence, we create a new branch based on the `master` branch to do the fix and open a PR.
+
+A few considerations when you open a PR:
+- Be sure the PR is going to and from the correct branches. Like to merge docs-staging to master, you'll see "master < docs-staging", read from right-to-left.
+- Give a solid _title_ and _description_ about the updates.
+- Tag _reviewers_, including writers and engineers
+- _Assign_ anyone who you don't expect to review but might be interested in automatic updates via email
+- Add _labels_. In this case all component labels apply, as well as the docs label.
+- Add a _milestone_
+
 # How to add a new file to the site
 
 To add content to the site:
