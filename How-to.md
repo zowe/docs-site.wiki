@@ -26,6 +26,7 @@ For `docs-staging`
 So as you see, a PR adds kind of a review layer to the whole process.
 
 For `master`
+
 When making changes to the `master` branch, you have to create a PR each time. The `master` branch contains the official published doc and it enforces a series of checks like broken link, DCO, and build check by forcing a PR to be opened. You submit PRs against the `master` branch normally in two cases:
 - **Publish the next release doc like 1.0.1 doc.** To do this, create a PR to merge the `docs-staging` branch into the `master` branch usually three days before the GA date.
 - **Submit doc fixes to published doc**. For example, someone reported a typo, a broken link or proposed rewording of a sentence, we create a new branch based on the `master` branch to do the fix and open a PR.
