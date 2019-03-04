@@ -43,5 +43,13 @@
   - Create documentation for new features and enhance existing documentation
   
 #### **Rocket:**
+- Document new features and processes, including:
+  - Using AT-TLS to configure ZSS for HTTPS
+  - The Zowe Editor
+  - Enabling tracing on the Zowe Application Framework
+- Improve existing documentation of the Workflows application plug-in
+
+
+
 
 
