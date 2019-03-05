@@ -37,8 +37,8 @@
    - https://github.com/zowe/docs-site/issues/216
  
 #### **IBM:**
-  - 2019Q1: zTrial guided tour
-  - 2019Q1: More interactive doc format (GIFs, videos, etc). Including: How to download and prepare the Zowe package; How to install Node for Zowe; How to install Zowe on z/OS
+  - zTrial guided tour
+  - More interactive doc format (GIFs, videos, etc). Including: How to download and prepare the Zowe package; How to install Node for Zowe; How to install Zowe on z/OS
   - More troubleshooting information
   - Create documentation for new features and enhance existing documentation
   
