@@ -1,4 +1,4 @@
-## Tag issues
+## Tag issues and Pull Requests
 
 It's a good practice to tag issues and Pull Requests with various labels to help you and Zowe PM more easily manage and track issues. When you open or noticed an issue in the doc repo, you can tag the issue as follows: 
 
