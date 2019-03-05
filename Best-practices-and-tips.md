@@ -1,3 +1,25 @@
+## Tag issues
+
+It's a good practice to tag issues and Pull Requests with various labels to help you and Zowe PM more easily manage and track issues. When you open or noticed an issue in the doc repo, you can tag the issue as follows: 
+
+* Assign labels
+  1. Add the `Docs` label to indicate that this is a documentation issue or has documentation impact.
+  2. Determine which component or area the issue belongs to and select the appropriate component label from the **Labels** list.
+    * `apiml`- Doc issue related to API Mediation Layer.
+    * `cli` - Doc issue related to Zowe CLI.
+    * `web ui` - Doc issue related to Zowe Application Framework, Zowe Desktop, or Zowe App Server.
+    * `zos services` - Doc issue related to z/OS Services, Zowe REST APIs.
+    * `ci/cd` - Issues for doc site, including doc site UX, automation, build etc. 
+    * `misc` - Used when you cannot determine which component or area one issue belongs to. 
+  3. (Optional) Determine if it's an enhancement or bug. 
+    * `enhancement` - New feature or request
+    * `bug` - Doc defects such as broken links.
+  4. (Optional) Add other labels that apply, for example, `help wanted`. For a list of labels, see https://github.com/zowe/docs-site/issues/labels. 
+
+* Assign a milestone
+
+  If you know the target release for a doc issue, make sure to add the milestone for tracking purpose.  
+
 ## Editing files
 
 Before making any changes/edits, go to GH Desktop and ensure your local repository is up to date: click Fetch origin and click Pull origin if you see that there are changes that you have not pulled (updated) in your local repository. This is indicated by a small notification dot with the number of upcoming changes.
