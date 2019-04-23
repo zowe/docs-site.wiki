@@ -17,20 +17,20 @@ User feedback in other channels including Slack are directly converted into GitH
 
 ### Feedback from NPS
 
-1. документация скудная. нет подробного описания переконфигурации компонентов (Google translate: The documentation is scant. No detailed description of component reconfiguration.)
+1. `документация скудная. нет подробного описания переконфигурации компонентов` (Google translate: The documentation is scant. No detailed description of component reconfiguration.)
 
    [**Update**] Issue https://github.com/zowe/docs-site/issues/366 is opened as part of the solution. 
 
-1. It would be highly helpful if someone can create an educational video on installing Zowe. Personal would like video for Installing Zowe CLI.
+1. `It would be highly helpful if someone can create an educational video on installing Zowe. Personal would like video for Installing Zowe CLI.`
 
    [**Update**] Issue https://github.com/zowe/docs-site/issues/38 is tracking the videos.
 
-1. There is very little information on how the apps in the ZOWE desktop work.
+1. `There is very little information on how the apps in the ZOWE desktop work.`
 
    [**Update**] Enriched information about the Editor and Workflow app. Need to look at more.
 
 ### Feedback from doc survey
-1. Lack of information about problems faced during install. Have a list of errors/problems people have had when trying to install and provide possible solutions. 
+1. `Lack of information about problems faced during install. Have a list of errors/problems people have had when trying to install and provide possible solutions.` 
 
    [**Update**] Several issues are opened trying to provide more troubleshooting information. See the following ones: 
    * [#452 Troubleshooting AT-TLS for the Application Server](https://github.com/zowe/docs-site/issues/452)
