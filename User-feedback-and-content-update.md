@@ -49,7 +49,7 @@ User feedback in other channels including Slack are directly converted into GitH
 
 1. `Setup zlux on linux laptop with zss on tutorial system. Zowe site points to IBM developer tutorial but this is not in sync with actual zowe github repository. Sync doc with github repository (see slack channel zowe-tutorial-system)` 
 
-  [**Update**] Issue https://github.com/zowe/community/issues/48 closed and addressed this issue.
+   [**Update**] Issue https://github.com/zowe/community/issues/48 closed and addressed this issue.
 
 
 
