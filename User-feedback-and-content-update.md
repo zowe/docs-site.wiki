@@ -1,7 +1,7 @@
-User feedback is important to us. This section lists the user feedback on Zowe documentation and provides an update if any to each feedback. As a user, your feedback is not only heard. We value them and are making progress to address them to provide enhanced content experience.
+User feedback is important to us. As a user, your feedback is not only heard. We value them and are making progress to address them to provide enhanced content experience. **This section lists the user feedback on Zowe documentation that requires action and provides an update if any to each feedback.** 
 
 ## Feedback channels
-This section documents the annonymous comments that are received in the following channels and which require content updates.
+This section documents the anonymous comments that are received in the following channels and which require content updates.
 
 * NPS (Net Promoter Score)  
 
@@ -29,13 +29,27 @@ User feedback in other channels including Slack are directly converted into GitH
 
    [**Update**] Enriched information about the Editor and Workflow app. Need to look at more.
 
+1. `Hard to figure out where to start... the doc talks about services/APIs - where are they documented??????`
+
+   [**Update**] Issue https://github.com/zowe/docs-site/issues/537 is opened and under investigation.
+
+1. `What is the use/point of pages that have a 1 line description?`
+   
+   [**Update**] Issue https://github.com/zowe/docs-site/issues/536 is opened and under investigation.
+   
+
 ### Feedback from doc survey
+
 1. `Lack of information about problems faced during install. Have a list of errors/problems people have had when trying to install and provide possible solutions.` 
 
    [**Update**] Several issues are opened trying to provide more troubleshooting information. See the following ones: 
    * [#452 Troubleshooting AT-TLS for the Application Server](https://github.com/zowe/docs-site/issues/452)
    * [#453 Troubleshooting whitelist for explorer iFrame for ApplicationServer](https://github.com/zowe/docs-site/issues/453)
    * [#454 Update architecture section to help troubleshooting and explain subsystems more](https://github.com/zowe/docs-site/issues/454)
+
+1. `Setup zlux on linux laptop with zss on tutorial system. Zowe site points to IBM developer tutorial but this is not in sync with actual zowe github repository. Sync doc with github repository (see slack channel zowe-tutorial-system)` 
+
+  [**Update**] Issue https://github.com/zowe/community/issues/48 closed and addressed this issue.
 
 
 
