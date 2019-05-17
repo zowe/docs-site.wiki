@@ -31,7 +31,7 @@ User feedback in other channels including Slack are directly converted into GitH
 
 1. `Hard to figure out where to start... the doc talks about services/APIs - where are they documented??????`
 
-   [**Update**] Issue https://github.com/zowe/docs-site/issues/537 is opened and under investigation.
+   [**Update**] Issue https://github.com/zowe/docs-site/issues/537 and https://github.com/zowe/zowe-install-packaging/issues/485 is opened and under investigation.
 
 1. `What is the use/point of pages that have a 1 line description?`
    
