@@ -280,7 +280,7 @@ If you simply want to edit pages that are already there:
 
 Useful Links:
 - GitHub Source - https://github.com/zowe/docs-site
-- Local Build Test - http://localhost:8080/docs-site/ (bump by 2 if you rebuild in same cmd window/process)- Live Site - https://zowe.github.io/docs-site/
+- Local Build Test - http://localhost:8080/docs-site/latest (bump by 2 if you rebuild in same cmd window/process)- Live Site - https://zowe.github.io/docs-site/latest
 - Yarn install - https://yarnpkg.com/en/docs/install#windows-stable
 
 # How to embed videos in Zowe docs
