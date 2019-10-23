@@ -3,27 +3,27 @@ Review this section to find the how-to information about Zowe docs.
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [What is the Pull Request process and how to submit a PR?](#what-is-the-pull-request-process-and-how-to-submit-a-pr)
-	- [Understanding the doc branches](#understanding-the-doc-branches)
-	- [When to open a PR and how?](#when-to-open-a-pr-and-how)
+  - [Understanding the doc branches](#understanding-the-doc-branches)
+  - [When to open a PR and how?](#when-to-open-a-pr-and-how)
 - [Build and Archive Legacy Documentation](#build-and-archive-legacy-documentation)
-	- [Automatic Build](#automatic-build)
-	- [Tag A Patch Version](#tag-a-patch-version)
-	- [Archive Document And Create A Version](#archive-document-and-create-a-version)
+  - [Automatic Build](#automatic-build)
+  - [Tag A Patch Version](#tag-a-patch-version)
+  - [Archive Document And Create A Version](#archive-document-and-create-a-version)
 - [How to check broken links](#how-to-check-broken-links)
-	- [Understand The Link Check Warning / Error Message](#understand-the-link-check-warning-error-message)
+  - [Understand The Link Check Warning / Error Message](#understand-the-link-check-warning--error-message)
 - [How to build PDF](#how-to-build-pdf)
 - [How to add a new file to the site](#how-to-add-a-new-file-to-the-site)
 - [How to build the site](#how-to-build-the-site)
-	- [Preview Locally](#preview-locally)
-	- [Troubleshooting](#troubleshooting)
-		- [Errors when building locally?](#errors-when-building-locally)
+  - [Preview Locally](#preview-locally)
+- [How to publish TPSRs for a new release](#how-to-publish-tpsrs-for-a-new-release)
+  - [Troubleshooting](#troubleshooting)
 - [How to embed videos in Zowe docs](#how-to-embed-videos-in-zowe-docs)
 - [How to write what's new/release notes](#how-to-write-whats-newrelease-notes)
 - [How to report documentation progress and status?](#how-to-report-documentation-progress-and-status)
 - [How to author in Markdown?](#how-to-author-in-markdown)
-	- [What is Markdown?](#what-is-markdown)
-	- [How do I work the source files?](#how-do-i-work-the-source-files)
-	- [Which Markdown editor to use?](#which-markdown-editor-to-use)
+  - [What is Markdown?](#what-is-markdown)
+  - [How do I work the source files?](#how-do-i-work-the-source-files)
+  - [Which Markdown editor to use?](#which-markdown-editor-to-use)
 - [How to author content or a new release? What process to follow?](#how-to-author-content-or-a-new-release-what-process-to-follow)
 
 <!-- /TOC -->
@@ -270,6 +270,11 @@ If you simply want to edit pages that are already there:
 (You can kill process using ctrl+z or close window)
 1. Navigate to port on 'Done' message.
     - For example `http://localhost:8080/docs-site/`
+
+# How to publish TPSRs for a new release
+
+<!--TODO fill out this procedure  -->
+Each time that we deploy a new minor release (1.1.0, 1.2.0, etc...), update the tpsr.md file in master branch.
 
 ## Troubleshooting
 ### Errors when building locally?
