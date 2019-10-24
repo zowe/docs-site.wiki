@@ -15,9 +15,9 @@ Review this section to find the how-to information about Zowe docs.
 - [How to add a new file to the site](#how-to-add-a-new-file-to-the-site)
 - [How to build the site](#how-to-build-the-site)
   - [Preview Locally](#preview-locally)
-- [How to publish TPSRs and BoM for a new release](#how-to-publish-tpsrs-and-bom-for-a-new-release)
-  - [TPSRs](#tpsrs)
-  - [Bill of materials (BoM)](#bill-of-materials-bom)
+- [How to prepare appendix for a new release](#how-to-prepare-appendix-for-a-new-release)
+  - [Third-Party Software Requirements (TPSRs)](#third-party-software-requirements-tpsrs)
+  - [Bill of Materials (BoM)](#bill-of-materials-bom)
   - [Troubleshooting](#troubleshooting)
 - [How to embed videos in Zowe docs](#how-to-embed-videos-in-zowe-docs)
 - [How to write what's new/release notes](#how-to-write-whats-newrelease-notes)
@@ -273,37 +273,37 @@ If you simply want to edit pages that are already there:
 1. Navigate to port on 'Done' message.
     - For example `http://localhost:8080/docs-site/`
 
-# How to publish TPSRs and BoM for a new release
+# How to prepare appendix for a new release
 
-Update the `tpsr.md` and `bill-of-materials` files in `zowe/docs-site` for each Zowe minor release (1.1.0, 1.2.0, etc...). 
+For each Zowe minor release (1.1.0, 1.2.0, etc...), update `tpsr.md` and `bill-of-materials.md` in `zowe/docs-site/appendix`.
 
-## TPSRs
+## Third-Party Software Requirements (TPSRs)
 
-Update the TPSRs in `master` branch immediately after a Release Candidate (RC) is approved and released. Update the `active-development` branch TPSRs periodically too (it can have different dependencies). 
+Update TPSRs in the `master` branch immediately after a Release Candidate (RC) is approved/released. Update the `active-development` TPSRs periodically as well - it has some different dependencies. 
 
 1. Navigate to the Dependency Scan repository: https://github.com/zowe/zowe-dependency-scan-pipeline
    
    **Tip:** If you do not have access to the repository or Jenkins pipeline, reach out to a CI/CD Squad or Doc Squad member. 
 
-2. Create a new branch based on the previous release branch. For example, select `v1.5.0/master` and create a new branch based on it named `v1.6.0/master`. 
+2. Create a new branch based on the previous release branch. For example, select `v1.5.0/master` and create a new branch named `v1.6.0/master`. 
    
 3. In your new branch, open the file named `Jenkinsfile.license-scan`.
    
 4. Edit the line of code `ZOWE_MANIFEST_BRANCH:` to add the new value of `v1.6.0/master`.
  
-   **Tip:** You can build the TPSRs for an RC by typing `rc` instead and running the scan *prior* to a release, 
+   **Tip:** If you need to build this for an RC *prior* to release, you can type `rc` instead.
 
 5. Save, commit, and push your change.
    
-6. Navigate to the following Jenkins pipeline. On the left-side of the screen, click **Scan Repository Now** (this process locates the new branch that you just created and runs a build against that branch): https://wash.zowe.org:8443/job/Zowe%20Dependency%20Scan%20-%20Multibranch/job/v1.5.0%252Fmaster/
+6. Navigate to the Jenkins pipeline at the following URL. To configure the build for the branch you created, click **Scan Repository Now** on the left-hand side of the screen: https://wash.zowe.org:8443/job/Zowe%20Dependency%20Scan%20-%20Multibranch/job/v1.5.0%252Fmaster/
    
    For all subsequent runs, simply click **Build with Parameters**.
 
-7. Gather the `Dependency Attribution Markdown File.md` from **Build Artifacts** and use it to populate the TPSR.md file in doc-site. Open a PR when ready.
+7. Gather the `Dependency Attribution Markdown File.md` from **Build Artifacts** and populate the `tpsr.md` file in doc-site. Open a Pull Request when ready.
 
-## Bill of materials (BoM)
+##  Bill of Materials (BoM)
 
-The Bill of Materials is a manifest of every artifact that we deliver to customers (PAX file, CLI components, etc...). At this time, you must manually update the BoM for each release. Check in with your friendly CI/CD squad member to learn if there are any new artifacts. 
+The BoM is a manifest that includes every artifact that Zowe delivers to customers (PAX file, CLI components, etc...). At this time, you must manually update the BoM for each release. Check in with your friendly CI/CD squad member to learn if there are any new artifacts. 
 
 ## Troubleshooting
 ### Errors when building locally?
