@@ -299,7 +299,7 @@ Update the TPSRs in `master` branch immediately after a Release Candidate (RC) i
    
    For all subsequent runs, simply click **Build with Parameters**.
 
-7. Gather the `Dependency Attribution Markdown File.md` from **Build Artifacts** and use it to populate the TPSR.md file in doc-site. 
+7. Gather the `Dependency Attribution Markdown File.md` from **Build Artifacts** and use it to populate the TPSR.md file in doc-site. Open a PR when ready.
 
 ## Bill of materials (BoM)
 
