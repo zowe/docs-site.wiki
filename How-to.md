@@ -289,7 +289,7 @@ Update TPSRs in the `master` branch immediately after a Release Candidate (RC) i
    
 3. In your new branch, open the file named `Jenkinsfile.license-scan`.
    
-4. Edit the line of code `ZOWE_MANIFEST_BRANCH:` to add the new value of `v1.6.0/master`.
+4. Edit the line of code `ZOWE_MANIFEST_BRANCH:` to add the new value of `v1.6.0`.
  
    **Tip:** If you need to build this for an RC *prior* to release, you can type `rc` instead.
 
