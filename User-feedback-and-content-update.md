@@ -19,6 +19,18 @@ User feedback in other channels including Slack are directly converted into GitH
 
 ### In progress
 
+- > It would nice to have an online repo for all error messages though, like other products. I had to dig to figure out what was wrong (couldn't login to Zowe b/c of the cross memery server)
+    
+    [**Update**] This is a good suggestion. Thanks! This is one thing that the community has been doing. In v1.8.0, the APIML error messages will be published first. See the work in progress: https://github.com/zowe/docs-site/blob/master/docs/troubleshoot/troubleshoot-apiml-error-codes.md. 
+
+- > Can someone please update the docs `npm config set @brightside:registry https://api.bintray.com/npm/ca/brightside`  this should be a zowe repo 
+  
+    [**Update**] Under investigation
+
+- > Your documentation does not list all possible return codes for zlux-app-server log.  I am getting RC=12 on ZWESIS server  ZIS status for 1.7.1.  Consequently,  I had to backout back to 1.4.0.
+    
+    [**Update**] Under investigation
+
 - > документация скудная. нет подробного описания переконфигурации компонентов` (Google translate: The documentation is scant. No detailed description of component reconfiguration.)
 
    [**Update**] Issue https://github.com/zowe/docs-site/issues/366 is opened as part of the solution. 
