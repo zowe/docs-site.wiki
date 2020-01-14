@@ -23,10 +23,6 @@ User feedback in other channels including Slack are directly converted into GitH
     
     [**Update**] This is a good suggestion. Thanks! This is one thing that the community has been doing. In v1.8.0, the APIML error messages will be published first. See the work in progress: https://github.com/zowe/docs-site/blob/master/docs/troubleshoot/troubleshoot-apiml-error-codes.md. 
 
-- > Can someone please update the docs `npm config set @brightside:registry https://api.bintray.com/npm/ca/brightside`  this should be a zowe repo 
-  
-    [**Update**] Under investigation
-
 - > Your documentation does not list all possible return codes for zlux-app-server log.  I am getting RC=12 on ZWESIS server  ZIS status for 1.7.1.  Consequently,  I had to backout back to 1.4.0.
     
     [**Update**] Under investigation
@@ -53,6 +49,10 @@ User feedback in other channels including Slack are directly converted into GitH
 
 
 ### Resolved
+
+- > Can someone please update the docs `npm config set @brightside:registry https://api.bintray.com/npm/ca/brightside`  this should be a zowe repo  (01/09/2020)
+  
+    [**Update**] At this time, that is actually the correct syntax for the 1.x releases. The community is aware of this old Brightside artifact, and there is a plan to transition away from it in the next major release. To change it now would be considered a "Breaking change". In our [Active Development version](https://docs.zowe.org/active-development/), the command is already documented as `npm config set @zowe:registry`. (01/14/2020)
 
 -  > We are presently in the development phase with zowe, we think it has potential to become something great in future. Will there be an SMPE version of zowe coming up later? Thanks for the support. 8/9/19 
     
