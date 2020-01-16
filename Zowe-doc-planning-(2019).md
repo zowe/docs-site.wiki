@@ -20,7 +20,12 @@
     - Reduce overlapping content on zowe.org and Zowe doc site for better integration
   - Embedded assistance 
     - To embed documentation as a plug-in in Zowe Desktop or in Zowe build
-    - Targeted for users who don't have an Internet connection in their enterprise environment which prevents them from reading docs online.  
+    - Targeted for users who don't have an Internet connection in their enterprise environment which prevents them from reading docs online. 
+  - User feedback
+    - Continue to collect and address user feedback in various channels. 
+    - [Wiki](https://github.com/zowe/docs-site/wiki/User-feedback-and-content-update)
+  - Homepage redesign
+    - Redesign the homepage to include more useful information. See [#532](https://github.com/zowe/docs-site/issues/532) 
 	  
 ### Specific short term and long term planning
       
@@ -48,8 +53,3 @@
   - The Zowe Editor
   - Enabling tracing on the Zowe Application Framework
 - Improve existing documentation of the Workflows application plug-in
-
-
-
-
-
