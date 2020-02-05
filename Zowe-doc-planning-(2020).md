@@ -1,7 +1,3 @@
-# Retrospective
-
-* What did we accomplish in 2019? 
-* What do we need to focus on during 2019?
 
 "I wish Zowe Docs would..."
 
