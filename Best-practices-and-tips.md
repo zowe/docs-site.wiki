@@ -31,11 +31,13 @@ After finishing your updates, click Ctrl-S or File > Save to save your changes.
 
 ## About DCO
 
-"...technically every commit should be signed off as that is the idea behind DCO automation". 
+Every commit that you make in a Zowe GitHub repository must have a DCO signature. 
+Pull Requests cannot be merged without meeting the DCO Status Check. For more information, see [Developer Certificate of Origin (DCO)](https://developercertificate.org/).
 
-You can enable the DCO signoff tool https://github.com/coderanger/dco on PC if you don't want to copy/paste your signature in every commit manually. This works when committing via command-line or Github Desktop.
-
-If you make commits directly in the GitHub UI, you still must paste your signature into the commit.
+**Tips:**
+* You can enable [this DCO signoff tool](https://github.com/coderanger/dco) on your local PC if you don't want to copy/paste your signature in every commit manually. This works when committing via command-line or Github Desktop.
+* If you commit directly in the GitHub web UI, you can install the [DCO GitHub UI Chrome browser plugin](https://chrome.google.com/webstore/detail/dco-github-ui/onhgmjhnaeipfgacbglaphlmllkpoijo?hl=en). Configure the tool with the proper email address for "GitHub web-based operations". If you have GitHub email security enabled, the email may look like `36675406+BrandonJenkins14@users.noreply.github.com`
+* If you do not use these tools, you must manually sign off on every commit. 
 
 ## About branch and repo management
 
