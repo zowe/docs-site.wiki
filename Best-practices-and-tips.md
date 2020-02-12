@@ -36,7 +36,7 @@ Pull Requests cannot be merged without meeting the DCO Status Check. For more in
 
 **Tips:**
 * You can enable [this DCO signoff tool](https://github.com/coderanger/dco) on your local PC if you don't want to copy/paste your signature in every commit manually. This works when committing via command-line or Github Desktop.
-* If you commit directly in the GitHub web UI, you can install the [DCO GitHub UI Chrome browser plugin](https://chrome.google.com/webstore/detail/dco-github-ui/onhgmjhnaeipfgacbglaphlmllkpoijo?hl=en). Configure the tool with the proper email address for "GitHub web-based operations". If you have GitHub email security enabled, the email may look like `36675406+BrandonJenkins14@users.noreply.github.com`
+* If you commit directly in the GitHub web UI, you can install the [DCO GitHub UI Chrome browser plugin](https://chrome.google.com/webstore/detail/dco-github-ui/onhgmjhnaeipfgacbglaphlmllkpoijo?hl=en). Configure the tool with the proper email address for "GitHub web-based operations" (you can find this in your GitHub email settings). If you have GitHub email security enabled, the email may look like `36675406+BrandonJenkins14@users.noreply.github.com`
 * If you do not use these tools, you must manually sign off on every commit. 
 
 ## About branch and repo management
