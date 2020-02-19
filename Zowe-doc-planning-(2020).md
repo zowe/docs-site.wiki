@@ -8,6 +8,7 @@ What do we need to start doing or bring on the agenda in 2020?
 Improve users' end-to-end content experience. 
 * Idea: Create a resources page that consolidates useful blogs, videos, articles, websites that users could go to find Zowe related information to complement the existing documentation.
 * Idea: Provide an interactive on-boarding path on the doc site that recommends a learning path and learning resources based on user role and areas of interest.  The goal is to provide better beginner experience and reduce on-boarding time.
+* Doc quality: Run tools like Acrolinx to catch and fix quality issues (typos, grammar, etc)
 
 #### Search and discovery
 Enable users to find what they need.
@@ -29,7 +30,7 @@ Enable users to find what they need.
 
 ## Stop
 What didn't go so well? What should be improved?
-* DCO sign-off issue is a big pain, which took a lot of time communicating and fixing them. There should be a way to better handle this. 
+* DCO sign-off issue is a big pain, which took a lot of time communicating and fixing them. There should be a way to better handle this. For example, enable alert in the commit message field in both web UI, CLI, and web desktop.
 * A lot of branches need to be cleaned/removed. The branch names vary and makes it difficult to determine which can be deleted and which not. 
 
 ## Continue
