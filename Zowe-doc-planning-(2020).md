@@ -16,6 +16,7 @@ Enable users to find what they need.
 * Can we move the search box to zowe.org, for example. a box perhaps labeled `Search docs`. 
 * Also, on zowe.org, when people click Docs, they are not directed to the doc site immediately. Instead, they are directed to the section below and have to click Read the docs again to go to the doc site. This could be improved. The Docs section can also add more useful links like Installing z/OS components.
 * Customers find the Configuring Zowe section very confusing. The information there are optional. but people tend to think that it's required. Consider changing the name of this section. Like "Advanced configuration", "Post-installation configuration", etc and make it clear that these are optional. 
+* People cannot discover some useful guidelines, such as the video guideline (how to contribute a video). 
 
 #### Automation
 * Automate the generation of release notes
