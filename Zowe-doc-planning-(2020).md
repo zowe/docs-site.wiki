@@ -9,6 +9,7 @@ Improve users' end-to-end content experience.
 * Idea: Create a resources page that consolidates useful blogs, videos, articles, websites that users could go to find Zowe related information to complement the existing documentation.
 * Idea: Provide an interactive on-boarding path on the doc site that recommends a learning path and learning resources based on user role and areas of interest.  The goal is to provide better beginner experience and reduce on-boarding time.
 * Doc quality: Run tools like Acrolinx to catch and fix quality issues (typos, grammar, etc)
+* API doc
 
 #### Search and discovery
 Enable users to find what they need.
