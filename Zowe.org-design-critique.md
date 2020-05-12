@@ -1,7 +1,15 @@
 ### Search and discoverability
 
 * The search function is very useful but a lot of customers are not aware that they could search the docs. The search button is not so outstanding or obvious. We could perhaps so something to improve this.
+* The search function doesn't work for content that is included in a code section, for example if the doc is
+
+    ###How to fix overflow messages###
+    ```
+    ZWESIP1234 overflow (rc=3)
+    ```
+    then when a user sees the ZWESIP1234 in the log and searches it doesn't find it within the markdown code block.
 * Can we move the search box to zowe.org, for example. a box perhaps labeled Search docs.
+* Can troubleshooting information be clearer in the zowe.org with a (getting help if your desktop doesn't start, getting help if your install failed, ...) like an FAQ
 * Also, on zowe.org, when people click Docs, they are not directed to the doc site immediately. Instead, they are directed to the section below and have to click Read the docs again to go to the doc site. This could be improved.  --Done
 
 ### Content, experience
