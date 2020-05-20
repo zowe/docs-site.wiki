@@ -14,5 +14,5 @@
 * Suggest we add **Getting started** and **Trial** buttons to the header of the page, just like other websites.
 
 ### Ongoing improvements
-PR https://github.com/zowe/zowe.github.io/pull/85: Add Medium blog site
-PR https://github.com/zowe/zowe.github.io/pull/50: Add Who's using Zowe
+* PR https://github.com/zowe/zowe.github.io/pull/85: Add Medium blog site
+* PR https://github.com/zowe/zowe.github.io/pull/50: Add Who's using Zowe
