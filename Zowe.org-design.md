@@ -7,6 +7,7 @@
 
 ### Content, experience
 * The Docs section can also add more useful links like **Installing z/OS components**.
+* The video should be updated. 
 * People cannot easily discover some useful guidelines, such as the video guideline (how to contribute a video).
 * When users come to the site for the first time, they don't know where and how to get started. Suggest we add a role-based/personalized quick start section that directs users to related resources. 
 * We have the What's Zowe section, but don't explain why/the benefits of adopting Zowe. 
