@@ -9,6 +9,7 @@ It's a good practice to tag issues and Pull Requests with various labels to help
     * `cli` - Doc issue related to Zowe CLI.
     * `web ui` - Doc issue related to Zowe Application Framework, Zowe Desktop, or Zowe App Server.
     * `zos services` - Doc issue related to z/OS Services, Zowe REST APIs.
+    * `zowe explorer` - Doc issues related to the VSCode extension "Zowe Explorer".
     * `ci/cd` - Issues for doc site, including doc site UX, automation, build etc. 
     * `misc` - Used when you cannot determine which component or area one issue belongs to. 
   3. (Optional) Determine if it's an enhancement or bug. 
@@ -28,6 +29,14 @@ To edit a topic, click on a file in the left navigation pane to open the file co
 After finishing your updates, click Ctrl-S or File > Save to save your changes. 
 
 **How to comment out text:**  Enclose text with `<!--xxx-->`, where _xxx_ is the text.
+
+### Syntax and CI/CD Rules
+
+Make sure you adhere to the Markdown markup language syntax standards and linting rules. The Zowe Docs Jenkins CI/CD pipeline has several steps that contain quite rigid rules. Not adhering to these rules will result into a pipeline failure. Use the following rules for your reference:
+
+* Ensure that your cross-references are correct. For example, if you change an .md file name, fix its name in all other files where it was referenced.
+* Do not use a list item under the Level 1 `#` heading. You can use any ordered or unordered list under all other heading levels.
+* If you want to include a static image or an animated image to your .md file, do not use the suggested syntax in the official Markdown cheat sheet. Use the `<img src="your-gif.gif" alt="">` HTML tag instead. 
 
 ## About DCO
 
