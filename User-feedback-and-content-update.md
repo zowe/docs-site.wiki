@@ -19,6 +19,10 @@ User feedback in other channels including Slack are directly converted into GitH
 
 ### In progress
 
+- > La documentación es muy difícil de entender, le hace falta tener una guía de instlación y puesta en funcionamiento con cada uno de los requerimientos de software y el paso a paso para la instalación y puesta en marcha del entorno de desarrollo. La verdad ya tengo varios días y no he podido tener instalado mi ambiente de desarrollo. Espero que desarrollen una guía paso a paso y unos videos dónde se explique desde el principio hasta dejar el ambiente de desarrollo listo. (Google translate: The documentation is very difficult to understand, you need to have an installation and commissioning guide with each of the software requirements and the step by step for the installation and commissioning of the development environment. The truth is that I already have several days and I could not have installed my development environment. I hope they develop a step-by-step guide and some videos where it is explained from the beginning until the development environment is ready.) 
+   
+    Status: Backlog. Aligns with some focus areas of the Zowe docs. Will provide more updates here. 
+
 - > It would nice to have an online repo for all error messages though, like other products. I had to dig to figure out what was wrong (couldn't login to Zowe b/c of the cross memery server)
     
     [**Update**] This is a good suggestion. Thanks! This is one thing that the community has been doing. In v1.8.0, the APIML error messages will be published first. See the work in progress: https://github.com/zowe/docs-site/blob/master/docs/troubleshoot/troubleshoot-apiml-error-codes.md. 
