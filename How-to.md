@@ -105,8 +105,12 @@ Please follow these steps to archive documentation. Below example are based on a
 
    <img src="images/input-parameters.png" width="400">
 
-   - The build will create a protected branch called `v1.1.x`. Same as `mater` branch, any changes made to this branch requires pull request, reviewer and DCO check passed.
-   - New branch `v1.1.x` will trigger a new build, and publish the build result to `gh-pages` branch `v1-1-x` folder. _Please note, the folder name is using `-` instead of `.`, which is a limitation of VuePress._
+   The build will create a protected branch called `v1.1.x`. Same as `mater` branch, any changes made to this branch requires pull request, reviewer and DCO check passed. 
+
+1. Build the new branch. Go to https://wash.zowe.org:8443/blue/organizations/jenkins/docs-site/branches/, scroll to locate the new branch you created, and click on `Build`. 
+
+   This will publish the build result to `gh-pages` branch `v1-1-x` folder. _Please note, the folder name is using `-` instead of `.`, which is a limitation of VuePress._
+
 1. Update the Algolia crawler configuration to enable search for the new version.
     1. Go to https://github.com/algolia/docsearch-configs/blob/master/configs/zowe.json#L7.
     1. Click the Edit pen to edit this file.
