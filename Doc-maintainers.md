@@ -5,10 +5,10 @@ When there is a PR or an issue about a certain component that need doc review, p
 | Component/Area | Maintainer/PR reviewer | GitHub ID 
 | --- | --- | ---
 | API Mediation Layer | Andrew Jandacek  | @janan07
-| Zowe CLI | Brandon Jenkins | @BrandonJenkins14
+| Zowe CLI | Michael Aimino | @MichaelABroadcom 
 | Zowe Explorer | Igor Kazmyr | @IgorCATech
 | Zowe App Framework | Alex Jin | @ajinrocket 
-| Zowe z/OS installation | Ashley Li | @nannanli
+| Zowe z/OS installation, z/OS services | Ashley Li | @nannanli
 
 ## Other release responsibilities
 
@@ -16,6 +16,6 @@ When there is a PR or an issue about a certain component that need doc review, p
 | --- | --- | ---
 | TSC rep | ?? | 
 | Release notes | Ashley | @nannanli
-| Basic doc site setup | Pluto | @PlutoZhang
+| Basic doc site setup and check | Pluto | @PlutoZhang
 | TPSR | ?? |  
 | PR wrangler | Ashley | @nannanli 
