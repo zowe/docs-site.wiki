@@ -14,8 +14,8 @@ When there is a PR or an issue about a certain component that need doc review, p
 
 | Area | Lead/Owner | GitHub ID 
 | --- | --- | ---
-| TSC rep | ?? | 
+| TSC rep | Michael | @MichaelABroadcom
 | Release notes | Ashley | @nannanli
 | Basic doc site setup and check | Pluto | @PlutoZhang
-| TPSR | ?? |  
+| TPSR | Rotate |  ALL
 | PR wrangler | Ashley | @nannanli 
