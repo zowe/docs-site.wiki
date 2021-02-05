@@ -303,7 +303,13 @@ Update TPSRs in the `master` branch immediately after a Release Candidate (RC) i
    
    For all subsequent runs, simply click **Build with Parameters**.
 
-7. Gather the `Dependency Attribution Markdown File.md` from **Build Artifacts** and populate the `tpsr.md` file in doc-site. Open a Pull Request when ready.
+7. After the build is complete, there will be three .zip files for download. Select `license_reports.zip` and click to download it to your desktop. 
+
+8. Then extract the `license_reports.zip` file and locate the `markdown_dependency_report.md` file. 
+
+9. Copy the content in the `markdown_dependency_report.md` file. Go to the /docs folder, navigate to /appendix/tpsr.md, and replace all the content in the `tpsr.md` file. 
+
+10. Open a Pull Request when ready.
 
 ##  Bill of Materials (BoM)
 
