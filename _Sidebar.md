@@ -1,7 +1,9 @@
 ### Release management for docs
 - [Doc readiness checklist](https://github.com/zowe/docs-site/wiki/doc-readiness-checklist)
   - [v1.17.0 doc readiness](https://github.com/zowe/docs-site/wiki/v1.17.0-doc-readiness)
+  - [v1.18.0 doc readiness](https://github.com/zowe/docs-site/wiki/v1.18.0-doc-readiness)
 - Doc planning
+  - [Zowe doc planning (21PI1)](https://github.com/zowe/community/blob/master/Project%20Management/PI%20Planning/21PI1%20Planning/Zowe%20Doc%20Squad%20Objectives.md)
   - [Zowe doc planning (20PI4)](https://github.com/zowe/community/blob/master/Project%20Management/PI%20Planning/20PI4%20Planning/Zowe%20Docs%20Objectives.md)
   - [Zowe doc planning (20PI3)](https://github.com/zowe/community/blob/master/Project%20Management/PI%20Planning/20PI3%20Planning/Zowe%20Docs%20Objectives.md)
   - [Zowe doc planning (2019)](https://github.com/zowe/docs-site/wiki/Zowe-doc-planning-(2019))
