@@ -12,6 +12,7 @@
 ### During migration
 * Pick a down time  
 * Notice to the community at the day [Ashley]
+* Update the Google Analytics tracking ID to use Zowe one in the config file before the merge
 
 ### Post migration check
 * Create an issue for tracking migration issues  [Ashley]
