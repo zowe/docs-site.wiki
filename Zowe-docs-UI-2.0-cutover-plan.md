@@ -72,4 +72,6 @@
 4. Versioned documentation 
    * Click the version drop-down list and verify versioned component docs 
 
-If you find any issues, post them as a comment in this GitHub issue https://github.com/zowe/docs-site/issues/1721.
+If you find any issues, post them as a comment in this GitHub issue https://github.com/zowe/docs-site/issues/1721. 
+
+If you want to preview the site locally by building the site by yourself, clone the [zowe-docs-v2](https://github.com/zowe/docs-site/tree/zowe-docs-v2) branch and [follow the instructions](https://github.com/zowe/docs-site/tree/zowe-docs-v2#previewing-or-testing-the-doc-site-locally) in the README file. 
