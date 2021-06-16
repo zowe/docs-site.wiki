@@ -1,6 +1,7 @@
 ## Checkpoints
 
-* Community testing and issue fix (including doc squad) - **Jun 17 - 20**
+* Community testing and issue fix (including doc squad) - **Jun 17 - 20** 
+  * Report issues in https://github.com/zowe/docs-site/issues/1721. 
 * System demo - **Jun 21** 
 * GA - **Jun 22**
 * Social promotion - **Jun 23**
