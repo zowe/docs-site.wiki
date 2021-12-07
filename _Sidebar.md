@@ -1,5 +1,6 @@
 ### Release management for docs
 - [Doc readiness checklist](https://github.com/zowe/docs-site/wiki/doc-readiness-checklist)
+  - [v1.26.0 doc readiness](https://github.com/zowe/docs-site/wiki/v1.26-doc-readiness)
   - [v1.17.0 doc readiness](https://github.com/zowe/docs-site/wiki/v1.17.0-doc-readiness)
   - [v1.18.0 doc readiness](https://github.com/zowe/docs-site/wiki/v1.18.0-doc-readiness)
 - Doc planning
