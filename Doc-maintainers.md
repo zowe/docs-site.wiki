@@ -2,20 +2,20 @@
 
 When there is a PR or an issue about a certain component that need doc review, please @ the corresponding GitHub ID. 
 
-| Component/Area | Maintainer/PR reviewer | GitHub ID 
+| Area | Maintainer/PR reviewer | GitHub ID 
 | --- | --- | ---
 | API Mediation Layer | Andrew Jandacek  | @janan07
-| Zowe CLI | Michael Aimino | @MichaelABroadcom 
+| Zowe CLI | James Bauman | @JamesBauman 
 | Zowe Explorer | Igor Kazmyr | @IgorCATech
-| Zowe App Framework | Alex Jin | @ajinrocket 
-| Zowe z/OS installation, z/OS services | Ashley Li | @nannanli
+| Zowe Application Framework | Lobhas Paradkar | @lparadkar-rocket
+| Zowe z/OS installation | Samantha Su | @samanthasusu
+| General Zowe | Ashley Li | @nannanli
 
 ## Other release responsibilities
 
 | Area | Lead/Owner | GitHub ID 
 | --- | --- | ---
-| TSC rep | Michael | @MichaelABroadcom
+| TSC rep | TBD | TBD
 | Release notes | Ashley | @nannanli
-| Basic doc site setup and check | Pluto | @PlutoZhang
+| Basic doc site setup and check | Samantha | @samanthasusu
 | TPSR | Rotate |  ALL
-| PR wrangler | Ashley | @nannanli 
