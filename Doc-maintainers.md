@@ -6,7 +6,7 @@ When there is a PR or an issue about a certain component that need doc review, p
 | --- | --- | ---
 | API Mediation Layer | Andrew Jandacek  | @janan07
 | Zowe CLI | James Bauman | @JamesBauman 
-| Zowe Explorer | Igor Kazmyr | @IgorCATech
+| Zowe Explorer | James Bauman | @JamesBauman
 | Zowe Application Framework | Lobhas Paradkar | @lparadkar-rocket
 | Zowe z/OS installation | Samantha Su | @samanthasusu
 | General Zowe | Ashley Li | @nannanli
@@ -15,7 +15,7 @@ When there is a PR or an issue about a certain component that need doc review, p
 
 | Area | Lead/Owner | GitHub ID 
 | --- | --- | ---
-| TSC rep | TBD | TBD
+| TSC rep | Andrew Jandacek | @janan07
 | Release notes | Ashley | @nannanli
 | Basic doc site setup and check | Samantha | @samanthasusu
 | TPSR | Rotate |  ALL
